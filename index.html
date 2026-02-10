@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ejecicio Condicionales y Bucles</title>
+    <style>
+      .border-verde {
+        border-color: 1px solid green;
+      }
+      .border-rojo {
+        border-color: 1px solid red;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Ejercicio de Condicionales y Bucles</h1>
+    <div>
+      <p>Edad</p>
+    </div>
+    <div id="div">
+      <input type="input" placeholder="17" id="input" />
+      <button type="submit" id="Botón">Entrar</button>
+    </div>
+
+    <script>
+      console.log("Ejercicio 1");
+      let input = document.querySelector("#Edad");
+      let div = document.querySelector("#div")
+      let Botón = document.querySelector("#Botón");
+      function escribir(){
+        if (input.value>=18){
+            div.classList.add("border-verde");
+            div.classList.remove("border-rojo")
+        } else {
+            div.classList.add("border-verde");
+            div.classList.remove("border-rojo");
+      }
+      div.innerHTML = input.value;
+    }botton.addEventListener("Click")
+      // 1.Seleccionar input
+      // 2.Selecionar button
+      // 3.Console --> input botton
+      // 4.Añadir evento classe a button
+      // 5.Crear funcion
+
+      // 6.Console.log ("dentro función")
+      // 7.Leemos el value del input y lo pasamos a edad
+      // Miramos si es > 18
+      // Sí
+    </script>
+  </body>
+</html>
